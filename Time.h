@@ -13,35 +13,35 @@ private:
     void normalized(int hours, int minutes);
 
 public:
-    // Конструкторы (не менее трех: по умолчанию, с параметрами, копирования)
+    // ГЉГ®Г­Г±ГІГ°ГіГЄГІГ®Г°Г» (Г­ГҐ Г¬ГҐГ­ГҐГҐ ГІГ°ГҐГµ: ГЇГ® ГіГ¬Г®Г«Г·Г Г­ГЁГѕ, Г± ГЇГ Г°Г Г¬ГҐГІГ°Г Г¬ГЁ, ГЄГ®ГЇГЁГ°Г®ГўГ Г­ГЁГї)
     Time();
     Time(int hours, int minutes);
     Time(const Time& other);
 
-    // Свойства (геттеры и сеттеры)
+    // Г‘ГўГ®Г©Г±ГІГўГ  (ГЈГҐГІГІГҐГ°Г» ГЁ Г±ГҐГІГІГҐГ°Г»)
     int getHours() const;
     int getMinutes() const;
     void setHours(int hours);
     void setMinutes(int minutes);
 
-    // Метод добавления произвольного количества минут (возвращает новый Time)
+    // ГЊГҐГІГ®Г¤ Г¤Г®ГЎГ ГўГ«ГҐГ­ГЁГї ГЇГ°Г®ГЁГ§ГўГ®Г«ГјГ­Г®ГЈГ® ГЄГ®Г«ГЁГ·ГҐГ±ГІГўГ  Г¬ГЁГ­ГіГІ (ГўГ®Г§ГўГ°Г Г№Г ГҐГІ Г­Г®ГўГ»Г© Time)
     Time addMinutes(unsigned int minutes) const;
 
-    // Унарные операторы (++ и -- для минут)
+    // Г“Г­Г Г°Г­Г»ГҐ Г®ГЇГҐГ°Г ГІГ®Г°Г» (++ ГЁ -- Г¤Г«Гї Г¬ГЁГ­ГіГІ)
     Time& operator++();
     Time operator++(int);
     Time& operator--();
     Time operator--(int);
 
-    // Бинарные операторы (+ и - с количеством минут)
+    // ГЃГЁГ­Г Г°Г­Г»ГҐ Г®ГЇГҐГ°Г ГІГ®Г°Г» (+ ГЁ - Г± ГЄГ®Г«ГЁГ·ГҐГ±ГІГўГ®Г¬ Г¬ГЁГ­ГіГІ)
     Time operator+(unsigned int minutes) const;
     Time operator-(unsigned int minutes) const;
 
-    // Операторы приведения типа
+    // ГЋГЇГҐГ°Г ГІГ®Г°Г» ГЇГ°ГЁГўГҐГ¤ГҐГ­ГЁГї ГІГЁГЇГ 
     explicit operator short int() const;
     operator bool() const;
 
-    // Вывод на экран
+    // Г‚Г»ГўГ®Г¤ Г­Г  ГЅГЄГ°Г Г­
     void getInfo() const;
 };
 
