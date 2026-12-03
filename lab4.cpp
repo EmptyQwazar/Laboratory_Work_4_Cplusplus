@@ -1,9 +1,9 @@
-#include "lab4.h"
+#include "Time.h"
 
 int readInt() {
 	int val = 0;
 	while (!(std::cin >> val)) {
-		std::cout << "Îøèáêà! Ââåäèòå öåëîå ÷èñëî: ";
+		std::cout << "ĞÑˆĞ¸Ğ±ĞºĞ°! Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ Ñ†ĞµĞ»Ğ¾Ğµ Ñ‡Ğ¸ÑĞ»Ğ¾: ";
 		std::cin.clear();
 		std::cin.ignore(10000, '\n');
 	}
@@ -104,120 +104,120 @@ void Time::getInfo() const {
 }
 
 void Task1() {
-	std::cout << std::endl << "--- Çàäàíèå 1 (Êëàññ Time è äîáàâëåíèå ìèíóò) ---"
+	std::cout << std::endl << "--- Ğ—Ğ°Ğ´Ğ°Ğ½Ğ¸Ğµ 1 (ĞšĞ»Ğ°ÑÑ Time Ğ¸ Ğ´Ğ¾Ğ±Ğ°Ğ²Ğ»ĞµĞ½Ğ¸Ğµ Ğ¼Ğ¸Ğ½ÑƒÑ‚) ---"
 		<< std::endl;
 
 	Time tDefault;
-	std::cout << "1. Êîíñòğóêòîğ ïî óìîë÷àíèş: ";
+	std::cout << "1. ĞšĞ¾Ğ½ÑÑ‚Ñ€ÑƒĞºÑ‚Ğ¾Ñ€ Ğ¿Ğ¾ ÑƒĞ¼Ğ¾Ğ»Ñ‡Ğ°Ğ½Ğ¸Ñ: ";
 	tDefault.getInfo();
 	std::cout << std::endl;
 
-	std::cout << "Ââåäèòå ÷àñû: ";
+	std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ Ñ‡Ğ°ÑÑ‹: ";
 	int h = readInt();
-	std::cout << "Ââåäèòå ìèíóòû: ";
+	std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ Ğ¼Ğ¸Ğ½ÑƒÑ‚Ñ‹: ";
 	int m = readInt();
 
 	Time tUser(h, m);
-	std::cout << "2. Êîíñòğóêòîğ ñ ïàğàìåòğàìè (ïîñëå íîğìàëèçàöèè): ";
+	std::cout << "2. ĞšĞ¾Ğ½ÑÑ‚Ñ€ÑƒĞºÑ‚Ğ¾Ñ€ Ñ Ğ¿Ğ°Ñ€Ğ°Ğ¼ĞµÑ‚Ñ€Ğ°Ğ¼Ğ¸ (Ğ¿Ğ¾ÑĞ»Ğµ Ğ½Ğ¾Ñ€Ğ¼Ğ°Ğ»Ğ¸Ğ·Ğ°Ñ†Ğ¸Ğ¸): ";
 	tUser.getInfo();
 	std::cout << std::endl;
 
 	Time tCopy(tUser);
-	std::cout << "3. Êîíñòğóêòîğ êîïèğîâàíèÿ: ";
+	std::cout << "3. ĞšĞ¾Ğ½ÑÑ‚Ñ€ÑƒĞºÑ‚Ğ¾Ñ€ ĞºĞ¾Ğ¿Ğ¸Ñ€Ğ¾Ğ²Ğ°Ğ½Ğ¸Ñ: ";
 	tCopy.getInfo();
 	std::cout << std::endl;
 
 	int addMins = -1;
 	while (addMins < 0) {
-		std::cout << "Ââåäèòå êîëè÷åñòâî ìèíóò äëÿ äîáàâëåíèÿ (íåîòğèöàòåëüíîå): ";
+		std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ ĞºĞ¾Ğ»Ğ¸Ñ‡ĞµÑÑ‚Ğ²Ğ¾ Ğ¼Ğ¸Ğ½ÑƒÑ‚ Ğ´Ğ»Ñ Ğ´Ğ¾Ğ±Ğ°Ğ²Ğ»ĞµĞ½Ğ¸Ñ (Ğ½ĞµĞ¾Ñ‚Ñ€Ğ¸Ñ†Ğ°Ñ‚ĞµĞ»ÑŒĞ½Ğ¾Ğµ): ";
 		addMins = readInt();
 	}
 
 	Time tAdded = tUser.addMinutes(static_cast<unsigned int>(addMins));
-	std::cout << "Èñõîäíîå âğåìÿ: ";
+	std::cout << "Ğ˜ÑÑ…Ğ¾Ğ´Ğ½Ğ¾Ğµ Ğ²Ñ€ĞµĞ¼Ñ: ";
 	tUser.getInfo();
 	std::cout << std::endl;
 
-	std::cout << "Íîâîå âğåìÿ (+ " << addMins << " ìèí.): ";
+	std::cout << "ĞĞ¾Ğ²Ğ¾Ğµ Ğ²Ñ€ĞµĞ¼Ñ (+ " << addMins << " Ğ¼Ğ¸Ğ½.): ";
 	tAdded.getInfo();
 	std::cout << std::endl;
 }
 
 void Task2() {
-	std::cout << std::endl << "Çàäàíèå 2 (Ïåğåãğóçêà îïåğàòîğîâ äëÿ Time)"
+	std::cout << std::endl << "Ğ—Ğ°Ğ´Ğ°Ğ½Ğ¸Ğµ 2 (ĞŸĞµÑ€ĞµĞ³Ñ€ÑƒĞ·ĞºĞ° Ğ¾Ğ¿ĞµÑ€Ğ°Ñ‚Ğ¾Ñ€Ğ¾Ğ² Ğ´Ğ»Ñ Time)"
 		<< std::endl;
 
-	std::cout << "Ââåäèòå ÷àñû: ";
+	std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ Ñ‡Ğ°ÑÑ‹: ";
 	int h = readInt();
-	std::cout << "Ââåäèòå ìèíóòû: ";
+	std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ Ğ¼Ğ¸Ğ½ÑƒÑ‚Ñ‹: ";
 	int m = readInt();
 
 	Time base(h, m);
-	std::cout << "Èñõîäíîå âğåìÿ: ";
+	std::cout << "Ğ˜ÑÑ…Ğ¾Ğ´Ğ½Ğ¾Ğµ Ğ²Ñ€ĞµĞ¼Ñ: ";
 	base.getInfo();
 	std::cout << std::endl;
 
-	// Ïğåôèêñíûé ++t îò èñõîäíîãî âğåìåíè
+	// ĞŸÑ€ĞµÑ„Ğ¸ĞºÑĞ½Ñ‹Ğ¹ ++t Ğ¾Ñ‚ Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ¾Ğ³Ğ¾ Ğ²Ñ€ĞµĞ¼ĞµĞ½Ğ¸
 	Time tPreInc(h, m);
 	++tPreInc;
-	std::cout << "Ïğåôèêñíûé ++t: ";
+	std::cout << "ĞŸÑ€ĞµÑ„Ğ¸ĞºÑĞ½Ñ‹Ğ¹ ++t: ";
 	tPreInc.getInfo();
 	std::cout << std::endl;
 
-	// Ïîñòôèêñíûé t++ îò èñõîäíîãî âğåìåíè
+	// ĞŸĞ¾ÑÑ‚Ñ„Ğ¸ĞºÑĞ½Ñ‹Ğ¹ t++ Ğ¾Ñ‚ Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ¾Ğ³Ğ¾ Ğ²Ñ€ĞµĞ¼ĞµĞ½Ğ¸
 	Time tPostInc(h, m);
 	Time oldPostInc = tPostInc++;
-	std::cout << "Ïîñòôèêñíûé t++ (ñòàğîå): ";
+	std::cout << "ĞŸĞ¾ÑÑ‚Ñ„Ğ¸ĞºÑĞ½Ñ‹Ğ¹ t++ (ÑÑ‚Ğ°Ñ€Ğ¾Ğµ): ";
 	oldPostInc.getInfo();
-	std::cout << ", ñòàëî: ";
+	std::cout << ", ÑÑ‚Ğ°Ğ»Ğ¾: ";
 	tPostInc.getInfo();
 	std::cout << std::endl;
 
-	// Ïğåôèêñíûé --t îò èñõîäíîãî âğåìåíè
+	// ĞŸÑ€ĞµÑ„Ğ¸ĞºÑĞ½Ñ‹Ğ¹ --t Ğ¾Ñ‚ Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ¾Ğ³Ğ¾ Ğ²Ñ€ĞµĞ¼ĞµĞ½Ğ¸
 	Time tPreDec(h, m);
 	--tPreDec;
-	std::cout << "Ïğåôèêñíûé --t: ";
+	std::cout << "ĞŸÑ€ĞµÑ„Ğ¸ĞºÑĞ½Ñ‹Ğ¹ --t: ";
 	tPreDec.getInfo();
 	std::cout << std::endl;
 
-	// Ïîñòôèêñíûé t-- îò èñõîäíîãî âğåìåíè
+	// ĞŸĞ¾ÑÑ‚Ñ„Ğ¸ĞºÑĞ½Ñ‹Ğ¹ t-- Ğ¾Ñ‚ Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ¾Ğ³Ğ¾ Ğ²Ñ€ĞµĞ¼ĞµĞ½Ğ¸
 	Time tPostDec(h, m);
 	Time oldPostDec = tPostDec--;
-	std::cout << "Ïîñòôèêñíûé t-- (ñòàğîå): ";
+	std::cout << "ĞŸĞ¾ÑÑ‚Ñ„Ğ¸ĞºÑĞ½Ñ‹Ğ¹ t-- (ÑÑ‚Ğ°Ñ€Ğ¾Ğµ): ";
 	oldPostDec.getInfo();
-	std::cout << ", ñòàëî: ";
+	std::cout << ", ÑÑ‚Ğ°Ğ»Ğ¾: ";
 	tPostDec.getInfo();
 	std::cout << std::endl;
 
-	// Ïğèâåäåíèå ê short int (÷àñû)
+	// ĞŸÑ€Ğ¸Ğ²ĞµĞ´ĞµĞ½Ğ¸Ğµ Ğº short int (Ñ‡Ğ°ÑÑ‹)
 	short int onlyHours = static_cast<short int>(base);
-	std::cout << "Ïğèâåäåíèå ê short int (÷àñû): " << onlyHours << std::endl;
+	std::cout << "ĞŸÑ€Ğ¸Ğ²ĞµĞ´ĞµĞ½Ğ¸Ğµ Ğº short int (Ñ‡Ğ°ÑÑ‹): " << onlyHours << std::endl;
 
-	// Ïğèâåäåíèå ê bool (true åñëè âğåìÿ íå 00:00)
+	// ĞŸÑ€Ğ¸Ğ²ĞµĞ´ĞµĞ½Ğ¸Ğµ Ğº bool (true ĞµÑĞ»Ğ¸ Ğ²Ñ€ĞµĞ¼Ñ Ğ½Ğµ 00:00)
 	if (base) {
-		std::cout << "Ïğèâåäåíèå ê bool: true (âğåìÿ íå ğàâíî 00:00)"
+		std::cout << "ĞŸÑ€Ğ¸Ğ²ĞµĞ´ĞµĞ½Ğ¸Ğµ Ğº bool: true (Ğ²Ñ€ĞµĞ¼Ñ Ğ½Ğµ Ñ€Ğ°Ğ²Ğ½Ğ¾ 00:00)"
 			<< std::endl;
 	}
 	else {
-		std::cout << "Ïğèâåäåíèå ê bool: false (âğåìÿ ğàâíî 00:00)"
+		std::cout << "ĞŸÑ€Ğ¸Ğ²ĞµĞ´ĞµĞ½Ğ¸Ğµ Ğº bool: false (Ğ²Ñ€ĞµĞ¼Ñ Ñ€Ğ°Ğ²Ğ½Ğ¾ 00:00)"
 			<< std::endl;
 	}
 
-	// Áèíàğíûå + è - îò èñõîäíîãî âğåìåíè
+	// Ğ‘Ğ¸Ğ½Ğ°Ñ€Ğ½Ñ‹Ğµ + Ğ¸ - Ğ¾Ñ‚ Ğ¸ÑÑ…Ğ¾Ğ´Ğ½Ğ¾Ğ³Ğ¾ Ğ²Ñ€ĞµĞ¼ĞµĞ½Ğ¸
 	int delta = -1;
 	while (delta < 0) {
-		std::cout << "Ââåäèòå êîëè÷åñòâî ìèíóò äëÿ + è - (íåîòğèöàòåëüíîå): ";
+		std::cout << "Ğ’Ğ²ĞµĞ´Ğ¸Ñ‚Ğµ ĞºĞ¾Ğ»Ğ¸Ñ‡ĞµÑÑ‚Ğ²Ğ¾ Ğ¼Ğ¸Ğ½ÑƒÑ‚ Ğ´Ğ»Ñ + Ğ¸ - (Ğ½ĞµĞ¾Ñ‚Ñ€Ğ¸Ñ†Ğ°Ñ‚ĞµĞ»ÑŒĞ½Ğ¾Ğµ): ";
 		delta = readInt();
 	}
 	unsigned int uDelta = static_cast<unsigned int>(delta);
 
 	Time sumRes = base + uDelta;
-	std::cout << "Ğåçóëüòàò (+ " << uDelta << " ìèí.): ";
+	std::cout << "Ğ ĞµĞ·ÑƒĞ»ÑŒÑ‚Ğ°Ñ‚ (+ " << uDelta << " Ğ¼Ğ¸Ğ½.): ";
 	sumRes.getInfo();
 	std::cout << std::endl;
 
 	Time diffRes = base - uDelta;
-	std::cout << "Ğåçóëüòàò (- " << uDelta << " ìèí.): ";
+	std::cout << "Ğ ĞµĞ·ÑƒĞ»ÑŒÑ‚Ğ°Ñ‚ (- " << uDelta << " Ğ¼Ğ¸Ğ½.): ";
 	diffRes.getInfo();
 	std::cout << std::endl;
 }
