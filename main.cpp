@@ -1,25 +1,25 @@
 #include <clocale>
 #include <iostream>
-#include "lab4.h"
+#include "Time.h"
 
 int main() {
     std::setlocale(LC_ALL, "Russian");
 
     int choice = -1;
     while (choice != 0) {
-        std::cout << std::endl << "=== ÌÅÍÞ ËÀÁÎÐÀÒÎÐÍÎÉ ¹4 (ÂÀÐÈÀÍÒ 1) ===" << std::endl
-            << "1. Çàäàíèå 1 (Êëàññ Time è äîáàâëåíèå ìèíóò)" << std::endl
-            << "2. Çàäàíèå 2 (Ïåðåãðóçêà îïåðàòîðîâ)" << std::endl
-            << "0. Âûõîä" << std::endl;
+        std::cout << std::endl << "=== ÐœÐ•ÐÐ® Ð›ÐÐ‘ÐžÐ ÐÐ¢ÐžÐ ÐÐžÐ™ â„–4 (Ð’ÐÐ Ð˜ÐÐÐ¢ 1) ===" << std::endl
+            << "1. Ð—Ð°Ð´Ð°Ð½Ð¸Ðµ 1 (ÐšÐ»Ð°ÑÑ Time Ð¸ Ð´Ð¾Ð±Ð°Ð²Ð»ÐµÐ½Ð¸Ðµ Ð¼Ð¸Ð½ÑƒÑ‚)" << std::endl
+            << "2. Ð—Ð°Ð´Ð°Ð½Ð¸Ðµ 2 (ÐŸÐµÑ€ÐµÐ³Ñ€ÑƒÐ·ÐºÐ° Ð¾Ð¿ÐµÑ€Ð°Ñ‚Ð¾Ñ€Ð¾Ð²)" << std::endl
+            << "0. Ð’Ñ‹Ñ…Ð¾Ð´" << std::endl;
 
-        std::cout << "Âûáîð: ";
+        std::cout << "Ð’Ñ‹Ð±Ð¾Ñ€: ";
         choice = readInt();
 
         switch (choice) {
         case 1: Task1(); break;
         case 2: Task2(); break;
-        case 0: std::cout << "Âûõîä." << std::endl; break;
-        default: std::cout << "Íåâåðíûé ïóíêò." << std::endl; break;
+        case 0: std::cout << "Ð’Ñ‹Ñ…Ð¾Ð´." << std::endl; break;
+        default: std::cout << "ÐÐµÐ²ÐµÑ€Ð½Ñ‹Ð¹ Ð¿ÑƒÐ½ÐºÑ‚." << std::endl; break;
         }
     }
 
