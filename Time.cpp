@@ -157,14 +157,12 @@ void Task2() {
 	base.getInfo();
 	std::cout << std::endl;
 
-	// Префиксный ++t от исходного времени
 	Time tPreInc(h, m);
 	++tPreInc;
 	std::cout << "Префиксный ++t: ";
 	tPreInc.getInfo();
 	std::cout << std::endl;
 
-	// Постфиксный t++ от исходного времени
 	Time tPostInc(h, m);
 	Time oldPostInc = tPostInc++;
 	std::cout << "Постфиксный t++ (старое): ";
@@ -173,14 +171,12 @@ void Task2() {
 	tPostInc.getInfo();
 	std::cout << std::endl;
 
-	// Префиксный --t от исходного времени
 	Time tPreDec(h, m);
 	--tPreDec;
 	std::cout << "Префиксный --t: ";
 	tPreDec.getInfo();
 	std::cout << std::endl;
 
-	// Постфиксный t-- от исходного времени
 	Time tPostDec(h, m);
 	Time oldPostDec = tPostDec--;
 	std::cout << "Постфиксный t-- (старое): ";
@@ -189,11 +185,9 @@ void Task2() {
 	tPostDec.getInfo();
 	std::cout << std::endl;
 
-	// Приведение к short int (часы)
 	short int onlyHours = static_cast<short int>(base);
 	std::cout << "Приведение к short int (часы): " << onlyHours << std::endl;
 
-	// Приведение к bool (true если время не 00:00)
 	if (base) {
 		std::cout << "Приведение к bool: true (время не равно 00:00)"
 			<< std::endl;
@@ -203,7 +197,6 @@ void Task2() {
 			<< std::endl;
 	}
 
-	// Бинарные + и - от исходного времени
 	int delta = -1;
 	while (delta < 0) {
 		std::cout << "Введите количество минут для + и - (неотрицательное): ";
