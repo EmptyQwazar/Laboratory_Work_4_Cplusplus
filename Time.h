@@ -1,45 +1,37 @@
-#ifndef LAB4_H_
-#define LAB4_H_
-
-#include <iostream>
-
-int readInt();
+#ifndef TIME_H_
+#define TIME_H_
 
 class Time {
-public:
-    Time();
-    Time(int hours, int minutes);
-    Time(const Time& other);
+ private:
+  int hours_ = 0;
+  int minutes_ = 0;
 
-    int getHours() const;
-    int getMinutes() const;
-    void setHours(int hours);
-    void setMinutes(int minutes);
+  void normalized(int hours, int minutes);
 
-    Time addMinutes(unsigned int minutes) const;
+ public:
+  Time();
+  Time(int hours, int minutes);
+  Time(const Time& other);
 
-    Time& operator++();
-    Time operator++(int);
-    Time& operator--();
-    Time operator--(int);
+  int getHours() const;
+  int getMinutes() const;
+  void setHours(int hours);
+  void setMinutes(int minutes);
 
-    Time operator+(unsigned int minutes) const;
-    Time operator-(unsigned int minutes) const;
+  Time addMinutes(unsigned int minutes) const;
 
-    explicit operator short int() const;
-    operator bool() const;
+  Time& operator++();
+  Time operator++(int);
+  Time& operator--();
+  Time operator--(int);
 
-    void getInfo() const;
+  Time operator+(unsigned int minutes) const;
+  Time operator-(unsigned int minutes) const;
 
-private:
-    int hours_ = 0;
-    int minutes_ = 0;
+  explicit operator short int() const;
+  operator bool() const;
 
-    void normalized(int hours, int minutes);
-
+  void getInfo() const;
 };
 
-void Task1();
-void Task2();
-
-#endif
+#endif  // TIME_H_
